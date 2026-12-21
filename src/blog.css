@@ -149,3 +149,62 @@ article .katex-display {
     padding: 2rem 0;
   }
 }
+nav .language,
+.journal .pair {
+  padding: 0.35rem 0.8rem;
+  border: 1px solid var(--line);
+  text-decoration: none;
+  white-space: nowrap;
+}
+.journal .pair {
+  margin: 0 0 1rem 1rem;
+}
+.pair[aria-pressed="true"] {
+  background: var(--ink);
+  color: var(--paper);
+}
+.parallel {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2rem;
+}
+.parallel aside {
+  grid-column: 1/-1;
+  grid-row: 1;
+  position: static;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+}
+.parallel aside button {
+  margin: 0;
+}
+.parallel h1 {
+  font-size: 2rem;
+}
+article {
+  min-width: 0;
+}
+:lang(zh) h1,
+:lang(zh) h2,
+:lang(zh) h3 {
+  letter-spacing: 0;
+  line-height: 1.35;
+}
+@media (max-width: 760px) {
+  .parallel {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .parallel article + article {
+    border-top: 1px solid var(--line);
+  }
+  header,
+  nav {
+    flex-wrap: wrap;
+  }
+  nav {
+    gap: 0.6rem;
+    width: 100%;
+    justify-content: space-between;
+  }
+}
