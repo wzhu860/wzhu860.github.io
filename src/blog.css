@@ -1,0 +1,151 @@
+.journal {
+  padding: 4rem 0;
+  min-height: 75vh;
+  overflow-wrap: anywhere;
+}
+.filters,
+.tags,
+.note {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+.filters {
+  margin: 2rem 0 1rem;
+}
+.filters > * {
+  border: 1px solid var(--line);
+  padding: 0.75rem 1rem;
+  border-radius: 12px;
+  background: var(--paper);
+  min-width: 0;
+  max-width: 100%;
+}
+.filters input {
+  flex: 1 1 16rem;
+}
+.journal button {
+  border: none;
+  padding: 0;
+  text-decoration: underline;
+}
+.note {
+  justify-content: space-between;
+  padding: 2rem 0;
+  align-items: center;
+  border-top: 1px solid var(--line);
+  margin-top: 1rem;
+}
+a.note:hover {
+  text-decoration: none;
+}
+.note:hover h3 {
+  text-decoration: underline;
+}
+.note > div {
+  flex: 1 1 18rem;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.note img {
+  width: 14rem;
+  border-radius: 12px;
+}
+.tags {
+  font-size: 0.9rem;
+  margin-top: 1rem;
+  color: var(--text);
+}
+.reading {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 14rem;
+  gap: 5rem;
+  margin-top: 3rem;
+}
+.reading aside {
+  position: sticky;
+  top: 2rem;
+  align-self: start;
+  border-left: 1px solid var(--line);
+  padding-left: 1.4rem;
+}
+.reading button {
+  display: block;
+  text-align: left;
+  margin-top: 1rem;
+  text-decoration: none;
+}
+.reading button:hover {
+  text-decoration: underline;
+}
+article h1 {
+  font-size: clamp(2.3rem, 5vw, 4rem);
+}
+article h2 {
+  font-size: 2rem;
+  line-height: 1.2;
+  margin-top: 2.8rem;
+  scroll-margin-top: 2rem;
+}
+article p,
+article pre,
+article table,
+article img,
+article blockquote {
+  margin: 1.4rem 0;
+}
+article p {
+  line-height: 1.9;
+}
+article img {
+  border-radius: 1rem;
+}
+article pre {
+  background: #0d1117;
+  color: #ebf4ec;
+  overflow: auto;
+  padding: 1.2rem;
+  border-radius: 12px;
+}
+article :not(pre) > code {
+  background: var(--line);
+  color: var(--ink);
+  padding: 0.12rem 0.35rem;
+  border-radius: 4px;
+}
+article a {
+  text-decoration: underline;
+}
+article th,
+article td {
+  border: 1px solid var(--line);
+  padding: 0.65rem 1rem;
+}
+article ul,
+article ol {
+  padding-left: 1.4rem;
+  list-style: revert;
+}
+article blockquote {
+  border-left: 3px solid;
+  padding-left: 1rem;
+}
+article .katex-display {
+  overflow: auto;
+}
+@media (max-width: 760px) {
+  .reading {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2rem;
+  }
+  .reading aside {
+    position: static;
+    grid-row: 1;
+  }
+  .note img {
+    width: 100%;
+  }
+  .journal {
+    padding: 2rem 0;
+  }
+}
